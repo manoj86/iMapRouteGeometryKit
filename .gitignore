@@ -1,0 +1,33 @@
+.DS_Store
+/.build/
+/build/
+/Packages/
+DerivedData/
+xcuserdata/
+**/*.xcuserstate
+**/xcschemes/xcschememanagement.plist
+.swiftpm/configuration/registries.json
+.swiftpm/xcode/package.xcworkspace/contents.xcworkspacedata
+.netrc
+
+# Xcode and SwiftPM generated state
+*.log
+*.tmp
+*.temp
+*.swp
+
+# Local environment and signing credentials
+.env*
+!.env.example
+*.local.xcconfig
+*.mobileprovision
+*.provisionprofile
+*.p12
+*.pfx
+*.pem
+*.key
+*.p8
+*.jks
+*.keystore
+credentials/
+secrets/
